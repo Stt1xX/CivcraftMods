@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "glow_block:block/glowing_block"
+    }
+  }
+}
